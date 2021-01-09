@@ -4,7 +4,7 @@ Chciałbym tutaj opisać moje zmagania przy budowie platformy do astrofotografii
 
 ## Gotowy montaż:
 
-![Motor mount for Fastronik](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw1.jpg)
+[![Motor mount for Fastronik](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw1mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw1.jpg)
 
 Poniżej zamieszczam listę podzespołów, które wykorzystałem do budowy tego zestawu. Podane ceny są orientacyjne, mam świadomość, że można je dostać taniej kupując na azjatyckich serwisach. Mi zależało na czasie i żeby w miarę sprawnie to złożyć.
 
@@ -65,11 +65,11 @@ Tutaj chciałbym wyjaśnić, iż nie mam wiedzy elektronicznej, dlatego nie zami
 
 ### Dolna część płytki:
 
-![Dolna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw5.jpg)
+[![Dolna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw5mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw5.jpg)
 
 ### Górna część płytki
 
-![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw6.jpg)
+[![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw6mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw6.jpg)
 
 OPIS połączeń na płytce: 
 
@@ -89,27 +89,27 @@ GND – Podłączenie masy do modułu radiowego, do diody Led
 
 **Widok płytki z sterownikiem silnika krokowego:**
 
-![Widok płytki z sterownikiem silnika krokowego](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw8.jpg)
+[![Widok płytki z sterownikiem silnika krokowego](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw8mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw8.jpg)
 
 **Widok z góry na montaż śruby napędowej:**
 
-![Widok z góry na montaż śruby napędowej](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw9.jpg)
+[![Widok z góry na montaż śruby napędowej](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw9mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw9.jpg)
 
 **Widok astronikiem z silnikiem krokowym:**
 
-![Widok astronikiem z silnikiem krokowym](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw2.jpg)
+[![Widok astronikiem z silnikiem krokowym](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw2mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw2.jpg)
 
 **Dolna część montażu śruby napędowej:**
 
-![Dolna część montażu śruby napędowej](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw4.jpg)
+[![Dolna część montażu śruby napędowej](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw4mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw4.jpg)
 
 **Płytka z przymocowanym silnikiem krokowym do prowadnic:**
 
-![Płytka z przymocowanym silnikiem krokowym do prowadnic](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw7.jpg)
+[![Płytka z przymocowanym silnikiem krokowym do prowadnic](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw7mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw7.jpg)
 
 **Złożony zestaw podsespołów:**
 
-![Złożony zestaw podsespołów](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw3.jpg)
+[![Złożony zestaw podsespołów](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw3mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw3.jpg)
 
 ## BATCHOWKA do uruchomienia rejestrowania zdjeć przez lustrzanke Pentax K-r. 
 
