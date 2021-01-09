@@ -19,7 +19,7 @@ Poniżej zamieszczam listę podzespołów, które wykorzystałem do budowy tego
 5. Plytka drukowana 20x14, opornik 220Ohm, dioda Led
 6. [Obudowa Kradex Z54JH](http://www.rutronic.eu/index.php/oferta/obudowy_kradex/hermetyczne/z54jh-detail)
 
-7. [Program do obsługi Pentax K-R](https://pktriggercord.melda.info/)
+7. pktriggercord - [Program do obsługi Pentax K-R](https://pktriggercord.melda.info/)
 
 8. Program do obsługi ESP8266 [partofthething](https://github.com/partofthething/startracker), 
 zmodyfikowany o obsługę odbiornika radiowego.          
@@ -113,7 +113,7 @@ GND – Podłączenie masy do modułu radiowego, do diody Led
 
 ## BATCHOWKA do uruchomienia rejestrowania zdjeć przez lustrzanke Pentax K-r. 
 
-Lustrzanka podłączona do komputera przez 4m kabel usb.
+Należy ściągnąć pktriggercord i rozpakować zawartość archiwum do katalogu, dodać katalog do zmiennej PATH, oraz utworzyć odpowiednie katalogi do zapisu zdjęć. Lustrzanka K-r jest podłączona do komputera przez 4m kabel usb.
 
 [pkr1600b.bat](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Scripts/pkr1600b.bat)
 
