@@ -77,6 +77,7 @@ GND – Podłączenie masy do modułu radiowego, przez opornik 220Ohm
 ![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw6.jpg?raw=true)
 
 **Finalny projekt:**
+
 ![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw8.jpg?raw=true)
 ![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw9.jpg?raw=true)
 ![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw2.jpg?raw=true)
@@ -86,27 +87,9 @@ GND – Podłączenie masy do modułu radiowego, przez opornik 220Ohm
 
 BATCHOWKA do uruchomienia rejestrowania zdjeć przez lustrzanke Pentax K-r. Lustrzanka podłączona do komputera przez 4m kabel usb.
 
-`rem Skrypt do obsługi Pentax k-r – pktriggercord
 
-rundll32.exe cmdext.dll,MessageBeepStub
-timeout 10
-rundll32 user32.dll,MessageBeep
-pktriggercord-cli.exe -a 1.7 -i 1600 -t 60 -o .\OUT1600\ASTRO1 --file_format PEF --color_space sRGB 
--q 3 -F 5 -d 5
-rundll32 user32.dll,MessageBeep
-timeout 10
-rundll32 user32.dll,MessageBeep
-pktriggercord-cli.exe -a 1.7 -i 1600 -t 60 -o .\OUT1600\ASTRO_D1 --file_format PEF --color_space 
-sRGB -q 3 -F 1 -d 5
-rundll32 user32.dll,MessageBeep
-timeout 10
-rundll32 user32.dll,MessageBeep
-pktriggercord-cli.exe -a 1.7 -i 1600 -t 60 -o .\OUT1600\ASTRO2 --file_format PEF --color_space sRGB -q 3 -F 5 -d 5
-rundll32 user32.dll,MessageBeep
-timeout 10
-rundll32 user32.dll,MessageBeep
-pktriggercord-cli.exe -a 1.7 -i 1600 -t 60 -o .\OUT1600\ASTRO_D2 --file_format PEF --color_space sRGB -q 3 -F 1 -d 5
-rundll32.exe cmdext.dll,MessageBeepStub`
+
+
 
 Powyższy skrypt rejestruje w katalogu OUT1600 serie zdjęć o maskach ASTRO1*.PEF, ASTRO2*.PEF oraz ASTRO_D1*.PEF, ASTRO_D2*.PEF dla darków.
 * z jakością ustawioną w aparacie na 3 (maxymalna dla tego modelu) [F]
