@@ -87,10 +87,9 @@ GND – Podłączenie masy do modułu radiowego, przez opornik 220Ohm
 
 BATCHOWKA do uruchomienia rejestrowania zdjeć przez lustrzanke Pentax K-r. Lustrzanka podłączona do komputera przez 4m kabel usb.
 
+[pkr1600b.bat](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Scripts/pkr1600b.bat)
 
-
-
-
+Opis:
 Powyższy skrypt rejestruje w katalogu OUT1600 serie zdjęć o maskach ASTRO1*.PEF, ASTRO2*.PEF oraz ASTRO_D1*.PEF, ASTRO_D2*.PEF dla darków.
 * z jakością ustawioną w aparacie na 3 (maxymalna dla tego modelu) [F]
 * ilość klatek rejestrowanych [F]
@@ -98,5 +97,9 @@ Powyższy skrypt rejestruje w katalogu OUT1600 serie zdjęć o maskach ASTRO1*.P
 * przysłona [a]
 * iso [i]
 * czas otwarcia migawki [t]
+
+Inne:
+* rundll32.exe cmdext.dll,MessageBeepStub - dźwiek BeepStup
+* rundll32 user32.dll,MessageBeep - dźwięk Beep
 
 WYKORZYSTANY KOD PROGRAMU (ZMODYFIKOWANY O OBSŁUGĘ MODUŁU RADIOWEGO)
