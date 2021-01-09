@@ -102,4 +102,6 @@ Inne:
 * rundll32.exe cmdext.dll,MessageBeepStub - dźwiek BeepStup
 * rundll32 user32.dll,MessageBeep - dźwięk Beep
 
-WYKORZYSTANY KOD PROGRAMU (ZMODYFIKOWANY O OBSŁUGĘ MODUŁU RADIOWEGO)
+WYKORZYSTANY KOD PROGRAMU z [partofthething](https://github.com/partofthething/startracker) (ZMODYFIKOWANY O OBSŁUGĘ MODUŁU RADIOWEGO)
+
+[Astromount for Fastronik](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Arduino/astromount.ino)
