@@ -8,11 +8,11 @@ Chciałbym tutaj opisać moje zmagania przy budowie platformy do astrofotografii
 
 Poniżej zamieszczam listę podzespołów, które wykorzystałem do budowy tego zestawu. Podane ceny są orientacyjne, mam świadomość, że można je dostać taniej kupując na azjatyckich serwisach. Mi zależało na czasie i żeby w miarę sprawnie to złożyć.
 
-       1. [ast](http://astrojawil.pl)[Fastronik](http://astrojawil.pl/blog/moje-urzadzenia/fastronik)
+       1. Projekt [Fastronik](http://astrojawil.pl/blog/moje-urzadzenia/fastronik).
 
        2. [ESP8266 NodeMCU v2 - Cena 40zł](https://botland.com.pl/moduly-wifi/4450-modul-wifi-esp8266-nodemcu-v2-4mb-5903351241328.html)         
 
-       3. [BYJ28 48 5V + ULN2003 – Cena 11zł](https://botland.com.pl/silniki-krokowe/3480-silnik-krokowy-z-przekladnia-28byj-48-5v-01a-003nm-ze-sterownikiem-uln2003-5903351241458.html )
+       3. [BYJ28 48 5V + ULN2003 – Cena 11zł](https://botland.com.pl/silniki-krokowe/3480-silnik-krokowy-z-przekladnia-28byj-48-5v-01a-003nm-ze-sterownikiem-uln2003-5903351241458.html)
 
        4. [Czterokanałowy moduł radiowy 433 MHz + pilot – Cena 16zł](https://botland.com.pl/moduly-radiowe/16729-czterokanalowy-modul-radiowy-433-mhz-pilot.html)
 
@@ -26,15 +26,15 @@ Poniżej zamieszczam listę podzespołów, które wykorzystałem do budowy tego
          
           Później zmodyfikowałem go o obsługę pilota z pkt 4.
           
-       9. [Śruba napędowa trapezowa M8/1MM – L300MM Cena 40zł](https://poltech24.pl/sruba-trapezowa-nierdzewna-tr8x1-l300mm-nakretka-p-1834.html )
+       9. [Śruba napędowa trapezowa M8/1MM – L300MM Cena 40zł](https://poltech24.pl/sruba-trapezowa-nierdzewna-tr8x1-l300mm-nakretka-p-1834.html)
 
-       10. [Nakrętka z kasowaniem luzu Cena 9zł](https://poltech24.pl/nakretka-z-kasowaniem-luzu-tr8x1-reprap-drukarka-p-2032.html )
+       10. [Nakrętka z kasowaniem luzu Cena 9zł](https://poltech24.pl/nakretka-z-kasowaniem-luzu-tr8x1-reprap-drukarka-p-2032.html)
 
        11. Śruba 2*M6*120mm – stabilizacja płytki z silnikiem krokowym, mocowanie śruby napędowej
 
        12. Śruba 2*M6*35mm – mocowanie śruby napędowej
 
-       13. [Sprzęgło bez-luzowe – Cena 8zł](https://poltech24.pl/sprzeglo-bezluzowe-elastyczne-cnc-rs-d20l25-5x8-mm-zaciskane-srubami-imbusowymi-p-1401.html )
+       13. [Sprzęgło bez-luzowe – Cena 8zł](https://poltech24.pl/sprzeglo-bezluzowe-elastyczne-cnc-rs-d20l25-5x8-mm-zaciskane-srubami-imbusowymi-p-1401.html)
 
        14. Powerbank XIAOMI 20000mAh, 2*USB 5V
 
