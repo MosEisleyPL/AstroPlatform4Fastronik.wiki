@@ -19,8 +19,8 @@ Poniżej zamieszczam listę podzespołów, które wykorzystałem do budowy tego
 
 7. [Program do obsługi Pentax K-R](https://pktriggercord.melda.info/)
 
-8. Program do obsługi ESP8266 [partofthething](https://github.com/partofthething/startracker), zmodyfikowany o obsługę odbiornika radiowego.  
-          
+8. Program do obsługi ESP8266 [partofthething](https://github.com/partofthething/startracker), 
+zmodyfikowany o obsługę odbiornika radiowego.          
 9. [Śruba napędowa trapezowa M8/1MM – L300MM Cena 40zł](https://poltech24.pl/sruba-trapezowa-nierdzewna-tr8x1-l300mm-nakretka-p-1834.html)
 
 10. [Nakrętka z kasowaniem luzu Cena 9zł](https://poltech24.pl/nakretka-z-kasowaniem-luzu-tr8x1-reprap-drukarka-p-2032.html)
@@ -34,6 +34,8 @@ Poniżej zamieszczam listę podzespołów, które wykorzystałem do budowy tego
 14. Powerbank XIAOMI 20000mAh, 2*USB 5V
 
 15. Laser zielony – Cena 15zł
+
+**Odległość śruby napędowej od średnicy zawiasów.**
 
 Największym wyzwaniem była dla mnie budowa samego Fastronik-a i równomierne przykręcenie zawiasów jak i montaż śruby napędowej. 
 
@@ -65,6 +67,7 @@ D5, D6, D7, D8 – Sterowanie silnikiem krokowym wykorzystując układ ULN2003
 GND – Podłączenie masy do modułu radiowego, przez opornik 220Ohm
 3.3V – zasilanie modułu radiowego
 
-
+![Dolna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw5.jpg?raw=true)
+![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw6.jpg?raw=true)
 
 WYKORZYSTANY KOD PROGRAMU (ZMODYFIKOWANY O OBSŁUGĘ MODUŁU RADIOWEGO)
