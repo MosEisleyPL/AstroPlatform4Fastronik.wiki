@@ -61,29 +61,30 @@ Jest to odległość śruby napędowej od średnicy zawiasów dla FASTRONa 4. Dl
 
 Tutaj chciałbym wyjaśnić, iż nie mam wiedzy elektronicznej, dlatego nie zamieszczam schematu płytki drukowanej, a tylko zdjęcia poglądowe z przykładem rozmieszczenia połączeń.
 
-D1 – odczytywanie wartośći przy wciśnięciu przycisku A na pilocie. 
+![Dolna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw5.jpg)
+
+![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw6.jpg)
+
+D1 – odczytywanie wartości przy wciśnięciu przycisku A na pilocie. 
 Przytrzymanie tego klawisza przy podłączaniu zasilania z powerbanku, powoduje że silnik nie cofa do pozycji startowej.
 
-D4 – podłączenie diody. Świeci się stale podczas obrotu śruby do pozycji startowej. 
+D4 – podłączenie diody przez opornik 220Ohm. Świeci się stale podczas obrotu śruby do pozycji startowej. 
 Miga przy ekspozycji i wyliczaniu obrotu o dany krok.
 
 D5, D6, D7, D8 – Sterowanie silnikiem krokowym wykorzystując układ ULN2003
 
-GND – Podłączenie masy do modułu radiowego, przez opornik 220Ohm
+GND – Podłączenie masy do modułu radiowego, do diody Led
 
 3.3V – zasilanie modułu radiowego
 
-![Dolna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw5.jpg)
-![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw6.jpg)
-
 **Finalny projekt:**
 
-![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw8.jpg)
-![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw9.jpg)
-![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw2.jpg)
-![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw4.jpg)
-![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw7.jpg)
-![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw3.jpg)
+![Widok płytki z sterownikiem silnika krokowego](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw8.jpg)
+![Widok z góry na montaż śruby napędowej](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw9.jpg)
+![Widok astronikiem z silnikiem krokowym](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw2.jpg)
+![Dolna część montażu śruby napędowej](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw4.jpg)
+![Płytka z przymocowanym silnikiem krokowym do prowadnic](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw7.jpg)
+![Złożony zestaw podsespołów](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw3.jpg)
 
 BATCHOWKA do uruchomienia rejestrowania zdjeć przez lustrzanke Pentax K-r. Lustrzanka podłączona do komputera przez 4m kabel usb.
 
