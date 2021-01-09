@@ -147,3 +147,8 @@ Powyższy skrypt rejestruje w katalogu OUT1600 serie zdjęć o maskach ASTRO1*.P
 2020_11_21_Mat2- gwiazdozbiór Łabędź (DENEB), iso 1600, czas ekspozycji 60sek, lączny czas ekspozycji 470sek
 
 [2020_11_21_Mat2.jpg](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Photos/2020_11_21_Mat2.jpg)
+
+### PPROBLEMY I PLANOWANE ZMIANY:
+
+* Czasami podłączenie zasilania należy wykonać dwukrotnie. Nie wiem czemu tak się dzieje.
+* Dołożenie podgrzewania obiektywu lustrzanki, zapobiegając oszronienie w mroźne dni - drut lantanowy.
