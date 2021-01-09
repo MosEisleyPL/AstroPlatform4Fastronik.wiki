@@ -4,6 +4,8 @@ Chciałbym tutaj opisać moje zmagania przy budowie platformy do astrofotografii
 
 **Gotowy montaż:**
 
+`<img text="AAAA" src="https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw1.jpg">`
+
 ![https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw1.jpg](MotorMount For Fastronik)
 
 Poniżej zamieszczam listę podzespołów, które wykorzystałem do budowy tego zestawu. Podane ceny są orientacyjne, mam świadomość, że można je dostać taniej kupując na azjatyckich serwisach. Mi zależało na czasie i żeby w miarę sprawnie to złożyć.
