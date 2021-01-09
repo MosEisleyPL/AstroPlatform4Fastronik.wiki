@@ -61,13 +61,59 @@ Jest to odległość śruby napędowej od średnicy zawiasów dla FASTRONa 4. Dl
 
 Tutaj chciałbym wyjaśnić, iż nie mam wiedzy elektronicznej, dlatego nie zamieszczam schematu płytki drukowanej, a tylko zdjęcia poglądowe z przykładem rozmieszczenia połączeń.
 
-D1 – odczytywanie wartośći przy wciśnięciu przycisku A na pilocie. Przytrzymanie tego klawisza przy podłączaniu zasilania z powerbanku, powoduje że silnik nie cofa do pozycji startowej.
-D4 – podłączenie diody. Świeci się stale podczas obrotu śruby do pozycji startowej. Miga przy ekspozycji i wyliczaniu obrotu o dany krok.
+D1 – odczytywanie wartośći przy wciśnięciu przycisku A na pilocie. 
+Przytrzymanie tego klawisza przy podłączaniu zasilania z powerbanku, powoduje że silnik nie cofa do pozycji startowej.
+
+D4 – podłączenie diody. Świeci się stale podczas obrotu śruby do pozycji startowej. 
+Miga przy ekspozycji i wyliczaniu obrotu o dany krok.
+
 D5, D6, D7, D8 – Sterowanie silnikiem krokowym wykorzystując układ ULN2003
+
 GND – Podłączenie masy do modułu radiowego, przez opornik 220Ohm
+
 3.3V – zasilanie modułu radiowego
 
 ![Dolna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw5.jpg?raw=true)
 ![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw6.jpg?raw=true)
+
+**Finalny projekt:**
+![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw8.jpg?raw=true)
+![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw9.jpg?raw=true)
+![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw2.jpg?raw=true)
+![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw4.jpg?raw=true)
+![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw7.jpg?raw=true)
+![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw3.jpg?raw=true)
+
+BATCHOWKA do uruchomienia rejestrowania zdjeć przez lustrzanke Pentax K-r. Lustrzanka podłączona do komputera przez 4m kabel usb.
+
+`rem Skrypt do obsługi Pentax k-r – pktriggercord
+
+rundll32.exe cmdext.dll,MessageBeepStub
+timeout 10
+rundll32 user32.dll,MessageBeep
+pktriggercord-cli.exe -a 1.7 -i 1600 -t 60 -o .\OUT1600\ASTRO1 --file_format PEF --color_space sRGB 
+-q 3 -F 5 -d 5
+rundll32 user32.dll,MessageBeep
+timeout 10
+rundll32 user32.dll,MessageBeep
+pktriggercord-cli.exe -a 1.7 -i 1600 -t 60 -o .\OUT1600\ASTRO_D1 --file_format PEF --color_space 
+sRGB -q 3 -F 1 -d 5
+rundll32 user32.dll,MessageBeep
+timeout 10
+rundll32 user32.dll,MessageBeep
+pktriggercord-cli.exe -a 1.7 -i 1600 -t 60 -o .\OUT1600\ASTRO2 --file_format PEF --color_space sRGB -q 3 -F 5 -d 5
+rundll32 user32.dll,MessageBeep
+timeout 10
+rundll32 user32.dll,MessageBeep
+pktriggercord-cli.exe -a 1.7 -i 1600 -t 60 -o .\OUT1600\ASTRO_D2 --file_format PEF --color_space sRGB -q 3 -F 1 -d 5
+rundll32.exe cmdext.dll,MessageBeepStub`
+
+Powyższy skrypt rejestruje w katalogu OUT1600 serie zdjęć o maskach ASTRO1*.PEF, ASTRO2*.PEF oraz ASTRO_D1*.PEF, ASTRO_D2*.PEF dla darków.
+* z jakością ustawioną w aparacie na 3 (maxymalna dla tego modelu) [F]
+* ilość klatek rejestrowanych [F]
+* odstęp pomiędzy rejestrowaniem klatek [d]
+* przysłona [a]
+* iso [i]
+* czas otwarcia migawki [t]
 
 WYKORZYSTANY KOD PROGRAMU (ZMODYFIKOWANY O OBSŁUGĘ MODUŁU RADIOWEGO)
