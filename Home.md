@@ -1,12 +1,14 @@
-Welcome to the AstroPlatform4Fastronik wiki!
+# Welcome to the AstroPlatform4Fastronik wiki!
 
 Chciałbym tutaj opisać moje zmagania przy budowie platformy do astrofotografii. Również na wstępie chciałbym podziękować Panu Januszowi Wiland za pomoc i rady podczas budowy samego Fastronika - [astrojawil.pl](http://astrojawil.pl).
 
-**Gotowy montaż:**
+## **Gotowy montaż:**
 
 ![Motor mount for Fastronik](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw1.jpg)
 
 Poniżej zamieszczam listę podzespołów, które wykorzystałem do budowy tego zestawu. Podane ceny są orientacyjne, mam świadomość, że można je dostać taniej kupując na azjatyckich serwisach. Mi zależało na czasie i żeby w miarę sprawnie to złożyć.
+
+## Lista podzespołów i elementów:
 
 1. Projekt [Fastronik](http://astrojawil.pl/blog/moje-urzadzenia/fastronik)
 
@@ -35,7 +37,7 @@ zmodyfikowany o obsługę odbiornika radiowego.         
 
 15. Laser zielony – Cena 15zł
 
-**Odległość śruby napędowej od średnicy zawiasów.**
+## **Odległość śruby napędowej od średnicy zawiasów.**
 
 Największym wyzwaniem była dla mnie budowa samego Fastronik-a i równomierne przykręcenie zawiasów jak i montaż śruby napędowej. 
 
@@ -57,13 +59,19 @@ Czyli R = 1436,07 / (2xPI) = 228,6 mm
 
 Jest to odległość śruby napędowej od średnicy zawiasów dla FASTRONa 4. Dla FASTRONIKa, którego ramię jest dwa razy mniejsze czyli 114,3mm tą samą śrubą kręcimy ale dwa razy wolniej, czyli 1 obrót na DWIE minuty.
 
-**PRIOJEKT PŁYTKI.**
+## **PRIOJEKT PŁYTKI.**
 
 Tutaj chciałbym wyjaśnić, iż nie mam wiedzy elektronicznej, dlatego nie zamieszczam schematu płytki drukowanej, a tylko zdjęcia poglądowe z przykładem rozmieszczenia połączeń.
 
+### **Dolna część płytki:**
+
 ![Dolna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw5.jpg)
 
+### **Górna część płytki**
+
 ![Górna część płytki](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw6.jpg)
+
+OPIS połączeń na płytce: 
 
 D1 – odczytywanie wartości przy wciśnięciu przycisku A na pilocie. 
 Przytrzymanie tego klawisza przy podłączaniu zasilania z powerbanku, powoduje że silnik nie cofa do pozycji startowej.
@@ -77,20 +85,39 @@ GND – Podłączenie masy do modułu radiowego, do diody Led
 
 3.3V – zasilanie modułu radiowego
 
-**Finalny projekt:**
+## **Finalny projekt:**
+
+**Widok płytki z sterownikiem silnika krokowego:**
 
 ![Widok płytki z sterownikiem silnika krokowego](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw8.jpg)
+
+**Widok z góry na montaż śruby napędowej:**
+
 ![Widok z góry na montaż śruby napędowej](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw9.jpg)
+
+**Widok astronikiem z silnikiem krokowym:**
+
 ![Widok astronikiem z silnikiem krokowym](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw2.jpg)
+
+**Dolna część montażu śruby napędowej:**
+
 ![Dolna część montażu śruby napędowej](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw4.jpg)
+
+**Płytka z przymocowanym silnikiem krokowym do prowadnic:**
+
 ![Płytka z przymocowanym silnikiem krokowym do prowadnic](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw7.jpg)
+
+**Złożony zestaw podsespołów:**
+
 ![Złożony zestaw podsespołów](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw3.jpg)
 
-BATCHOWKA do uruchomienia rejestrowania zdjeć przez lustrzanke Pentax K-r. Lustrzanka podłączona do komputera przez 4m kabel usb.
+## **BATCHOWKA do uruchomienia rejestrowania zdjeć przez lustrzanke Pentax K-r. **
+
+Lustrzanka podłączona do komputera przez 4m kabel usb.
 
 [pkr1600b.bat](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Scripts/pkr1600b.bat)
 
-Opis:
+### **Opis:**
 Powyższy skrypt rejestruje w katalogu OUT1600 serie zdjęć o maskach ASTRO1*.PEF, ASTRO2*.PEF oraz ASTRO_D1*.PEF, ASTRO_D2*.PEF dla darków.
 * z jakością ustawioną w aparacie na 3 (maxymalna dla tego modelu) [F]
 * ilość klatek rejestrowanych [F]
@@ -99,10 +126,12 @@ Powyższy skrypt rejestruje w katalogu OUT1600 serie zdjęć o maskach ASTRO1*.P
 * iso [i]
 * czas otwarcia migawki [t]
 
-Inne:
+**Inne:**
 * rundll32.exe cmdext.dll,MessageBeepStub - dźwiek BeepStup
 * rundll32 user32.dll,MessageBeep - dźwięk Beep
 
-WYKORZYSTANY KOD PROGRAMU z [partofthething](https://github.com/partofthething/startracker) (ZMODYFIKOWANY O OBSŁUGĘ MODUŁU RADIOWEGO)
+## **WYKORZYSTANY KOD PROGRAMU z [partofthething](https://github.com/partofthething/startracker) (ZMODYFIKOWANY O OBSŁUGĘ MODUŁU RADIOWEGO)**
 
 [Astromount for Fastronik](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Arduino/astromount.ino)
+
+# Przykładowe zdjęcia z zmontowanej platformy:
