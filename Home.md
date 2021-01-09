@@ -8,7 +8,7 @@ Chciałbym tutaj opisać moje zmagania przy budowie platformy do astrofotografii
 
 Poniżej zamieszczam listę podzespołów, które wykorzystałem do budowy tego zestawu. Podane ceny są orientacyjne, mam świadomość, że można je dostać taniej kupując na azjatyckich serwisach. Mi zależało na czasie i żeby w miarę sprawnie to złożyć.
 
-       1. [Fastronik](http://astrojawil.pl/blog/moje-urzadzenia/fastronik)
+       1. [ast](http://astrojawil.pl)[Fastronik](http://astrojawil.pl/blog/moje-urzadzenia/fastronik)
 
        2. [ESP8266 NodeMCU v2 - Cena 40zł](https://botland.com.pl/moduly-wifi/4450-modul-wifi-esp8266-nodemcu-v2-4mb-5903351241328.html)         
 
