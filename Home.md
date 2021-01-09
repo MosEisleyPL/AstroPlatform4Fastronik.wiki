@@ -1,6 +1,6 @@
 Welcome to the AstroPlatform4Fastronik wiki!
 
-Chciałbym tutaj opisać moje zmagania przy budowie platformy do astrofotografii. Również na wstępie chciałbym podziękować Panu Januszowi Wiland za pomoc i rady podczas budowy samego Fastronika - http://astrojawil.pl.
+Chciałbym tutaj opisać moje zmagania przy budowie platformy do astrofotografii. Również na wstępie chciałbym podziękować Panu Januszowi Wiland za pomoc i rady podczas budowy samego Fastronika - [astrojawil.pl](http://astrojawil.pl).
 
 **Gotowy montaż:**
 
