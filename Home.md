@@ -135,3 +135,15 @@ Powyższy skrypt rejestruje w katalogu OUT1600 serie zdjęć o maskach ASTRO1*.P
 [Astromount for Fastronik](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Arduino/astromount.ino)
 
 # Przykładowe zdjęcia z zmontowanej platformy:
+
+2020_11_18_1600_60 - zdjęcie Galaktyka M31 (ANDROMEDA), widoczne chmury, iso 1600, lączny czas ekspozycji 172sek
+
+[2020_11_18_1600_60.jpg](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Photos/2020_11_18_1600_60.jpg)
+
+2020_11_15_3200_30- gwiazdozbiór Łabędź (DENEB), widoczne chmury, iso 3200, lączny czas ekspozycji 240sek
+
+[2020_11_15_3200_30.jpg](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Photos/2020_11_15_3200_30.jpg)
+
+2020_11_21_Mat2- gwiazdozbiór Łabędź (DENEB), iso 1600, czas ekspozycji 60sek, lączny czas ekspozycji 470sek
+
+[2020_11_21_Mat2.jpg](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Photos/2020_11_21_Mat2.jpg)
