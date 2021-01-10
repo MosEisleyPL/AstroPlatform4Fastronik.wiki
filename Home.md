@@ -156,3 +156,4 @@ Powyższy skrypt rejestruje w katalogu OUT1600 serie zdjęć o maskach ASTRO1*.P
 
 * Czasami podłączenie zasilania należy wykonać dwukrotnie. Nie wiem czemu tak się dzieje.
 * Dołożenie podgrzewania obiektywu lustrzanki, zapobiegając oszronienie w mroźne dni - drut lantanowy.
+* Wykorzystanie modułu Wifi w ESP8266 i postawienie strony www z dodatkowymi informacjami.
