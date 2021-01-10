@@ -99,7 +99,7 @@ GND – Podłączenie masy do modułu radiowego, do diody Led
 
 [![Widok z góry na montaż śruby napędowej](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw9mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw9.jpg)
 
-**Widok astronikiem z silnikiem krokowym:**
+**Widok całości z silnikiem krokowym:**
 
 [![Widok astronikiem z silnikiem krokowym](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw2mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw2.jpg)
 
@@ -111,7 +111,7 @@ GND – Podłączenie masy do modułu radiowego, do diody Led
 
 [![Płytka z przymocowanym silnikiem krokowym do prowadnic](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw7mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw7.jpg)
 
-**Złożony zestaw podsespołów:**
+**Złożony zestaw podzespołów:**
 
 [![Złożony zestaw podsespołów](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw3mini.jpg)](https://github.com/MosEisleyPL/AstroPlatform4Fastronik/blob/master/Images/zlozonyZestaw3.jpg)
 
@@ -123,7 +123,7 @@ Należy ściągnąć pktriggercord i rozpakować zawartość archiwum do katalog
 
 ### **Opis:**
 Powyższy skrypt rejestruje w katalogu OUT1600 serie zdjęć o maskach ASTRO1*.PEF, ASTRO2*.PEF oraz ASTRO_D1*.PEF, ASTRO_D2*.PEF dla darków.
-* z jakością ustawioną w aparacie na 3 (maxymalna dla tego modelu) [F]
+* z jakością ustawioną w aparacie na 3 (maksymalna dla Pentax K-r) [F]
 * ilość klatek rejestrowanych [F]
 * odstęp pomiędzy rejestrowaniem klatek [d]
 * przysłona [a]
